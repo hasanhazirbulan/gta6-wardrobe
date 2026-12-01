@@ -1,0 +1,202 @@
+[
+  {
+    "id": "SAMPLE-flat-cap-tan",
+    "name": "Flat Cap (Tan)",
+    "slot": "hat",
+    "storeIds": ["SAMPLE-bronco-threads", "SAMPLE-second-wave"],
+    "price": 45,
+    "colors": ["#c8a97a", "#2c2c2c"],
+    "layer": 10,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-bucket-hat-white",
+    "name": "Bucket Hat (White)",
+    "slot": "hat",
+    "storeIds": ["SAMPLE-surf-swap", "SAMPLE-paradise-finds"],
+    "price": 30,
+    "colors": ["#ffffff", "#1a1a2e"],
+    "layer": 10,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-visor-neon",
+    "name": "Sport Visor (Neon Pink)",
+    "slot": "hat",
+    "storeIds": ["SAMPLE-ironclad-sport", "SAMPLE-track-kings"],
+    "price": 25,
+    "colors": ["#ff2d78"],
+    "layer": 10,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-shades-aviator",
+    "name": "Aviator Shades",
+    "slot": "glasses",
+    "storeIds": ["SAMPLE-neon-coast", "SAMPLE-surf-swap"],
+    "price": 60,
+    "colors": ["#c8a000", "#1a1a1a"],
+    "layer": 9,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-shades-sport",
+    "name": "Sport Wraparounds",
+    "slot": "glasses",
+    "storeIds": ["SAMPLE-ironclad-sport"],
+    "price": 80,
+    "colors": ["#00f5ff", "#000000"],
+    "layer": 9,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-tee-vice",
+    "name": "Vice City Graphic Tee",
+    "slot": "top",
+    "storeIds": ["SAMPLE-bronco-threads", "SAMPLE-neon-coast"],
+    "price": 35,
+    "colors": ["#1a1a2e", "#ff2d78"],
+    "layer": 5,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-polo-white",
+    "name": "Classic Polo (White)",
+    "slot": "top",
+    "storeIds": ["SAMPLE-polo-verde", "SAMPLE-glam-district"],
+    "price": 90,
+    "colors": ["#ffffff"],
+    "layer": 5,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-crop-pink",
+    "name": "Crop Top (Hot Pink)",
+    "slot": "top",
+    "storeIds": ["SAMPLE-neon-coast", "SAMPLE-surf-swap"],
+    "price": 40,
+    "colors": ["#ff2d78"],
+    "layer": 5,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-jersey-sport",
+    "name": "Mesh Basketball Jersey",
+    "slot": "top",
+    "storeIds": ["SAMPLE-ironclad-sport", "SAMPLE-track-kings"],
+    "price": 55,
+    "colors": ["#00f5ff", "#0d1117"],
+    "layer": 5,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-bomber-black",
+    "name": "Bomber Jacket (Black)",
+    "slot": "jacket",
+    "storeIds": ["SAMPLE-bronco-threads", "SAMPLE-second-wave"],
+    "price": 220,
+    "colors": ["#1a1a1a"],
+    "layer": 7,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-linen-blazer",
+    "name": "Linen Blazer (Cream)",
+    "slot": "jacket",
+    "storeIds": ["SAMPLE-glam-district", "SAMPLE-polo-verde"],
+    "price": 350,
+    "colors": ["#f5f0e0"],
+    "layer": 7,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-denim-shorts",
+    "name": "Cutoff Denim Shorts",
+    "slot": "bottom",
+    "storeIds": ["SAMPLE-second-wave", "SAMPLE-surf-swap"],
+    "price": 50,
+    "colors": ["#4a6fa5"],
+    "layer": 4,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-chinos-beige",
+    "name": "Slim Chinos (Beige)",
+    "slot": "bottom",
+    "storeIds": ["SAMPLE-glam-district", "SAMPLE-polo-verde"],
+    "price": 110,
+    "colors": ["#c8b89a"],
+    "layer": 4,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-track-pants",
+    "name": "Track Pants (Cyan Stripe)",
+    "slot": "bottom",
+    "storeIds": ["SAMPLE-ironclad-sport", "SAMPLE-track-kings"],
+    "price": 75,
+    "colors": ["#1a1a2e", "#00f5ff"],
+    "layer": 4,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-board-shorts",
+    "name": "Board Shorts (Tropical)",
+    "slot": "bottom",
+    "storeIds": ["SAMPLE-surf-swap", "SAMPLE-paradise-finds"],
+    "price": 45,
+    "colors": ["#2d7a3f", "#f5e642"],
+    "layer": 4,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-sneakers-high",
+    "name": "High-Top Sneakers",
+    "slot": "shoes",
+    "storeIds": ["SAMPLE-harbor-kicks", "SAMPLE-bronco-threads"],
+    "price": 180,
+    "colors": ["#ffffff", "#ff2d78"],
+    "layer": 2,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-loafers-tan",
+    "name": "Penny Loafers (Tan)",
+    "slot": "shoes",
+    "storeIds": ["SAMPLE-harbor-kicks", "SAMPLE-polo-verde"],
+    "price": 240,
+    "colors": ["#c8a97a"],
+    "layer": 2,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-sandals-sport",
+    "name": "Sport Sandals",
+    "slot": "shoes",
+    "storeIds": ["SAMPLE-harbor-kicks", "SAMPLE-paradise-finds"],
+    "price": 65,
+    "colors": ["#1a1a1a", "#00f5ff"],
+    "layer": 2,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-chain-gold",
+    "name": "Gold Chain Necklace",
+    "slot": "accessory",
+    "storeIds": ["SAMPLE-neon-coast", "SAMPLE-glam-district"],
+    "price": 500,
+    "colors": ["#f5c842"],
+    "layer": 6,
+    "verified": false
+  },
+  {
+    "id": "SAMPLE-watch-diver",
+    "name": "Diver's Watch",
+    "slot": "accessory",
+    "storeIds": ["SAMPLE-polo-verde", "SAMPLE-glam-district"],
+    "price": 850,
+    "colors": ["#1a1a2e", "#00f5ff"],
+    "layer": 6,
+    "verified": false
+  }
+]

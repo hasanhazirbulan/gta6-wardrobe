@@ -1,0 +1,112 @@
+[
+  {
+    "id": "SAMPLE-bronco-threads",
+    "name": "Bronco Threads",
+    "category": "casual-street",
+    "county": "Leonida",
+    "area": "Vice Beach North",
+    "howToFind": "SAMPLE — On the main strip near the surf rentals, look for the neon palm sign above the door.",
+    "mapX": 0.52,
+    "mapY": 0.28,
+    "editionLocked": false
+  },
+  {
+    "id": "SAMPLE-harbor-kicks",
+    "name": "Harbor Kicks",
+    "category": "footwear",
+    "county": "Leonida",
+    "area": "Port Galeano",
+    "howToFind": "SAMPLE — Ground floor of the Harbor Market building, opposite the fish stalls.",
+    "mapX": 0.38,
+    "mapY": 0.61,
+    "editionLocked": false
+  },
+  {
+    "id": "SAMPLE-glam-district",
+    "name": "Glam District Boutique",
+    "category": "formal",
+    "county": "Leonida",
+    "area": "Downtown Vice",
+    "howToFind": "SAMPLE — Corner of Versailles Ave and 7th, recognizable by the gold awning.",
+    "mapX": 0.47,
+    "mapY": 0.44,
+    "editionLocked": false
+  },
+  {
+    "id": "SAMPLE-surf-swap",
+    "name": "Surf & Swap",
+    "category": "souvenir-swim",
+    "county": "Leonida",
+    "area": "Sandy Shores",
+    "howToFind": "SAMPLE — Right on the beachfront promenade next to the jet-ski rental shack.",
+    "mapX": 0.65,
+    "mapY": 0.22,
+    "editionLocked": false
+  },
+  {
+    "id": "SAMPLE-ironclad-sport",
+    "name": "Ironclad Sport",
+    "category": "sportswear",
+    "county": "Leonida",
+    "area": "Port Galeano",
+    "howToFind": "SAMPLE — Large warehouse store near the stadium, blue and white facade.",
+    "mapX": 0.42,
+    "mapY": 0.58,
+    "editionLocked": false
+  },
+  {
+    "id": "SAMPLE-second-wave",
+    "name": "Second Wave",
+    "category": "thrift",
+    "county": "Leonida",
+    "area": "El Rancho Blvd",
+    "howToFind": "SAMPLE — Under the highway overpass, hand-painted sign, easy to miss from the main road.",
+    "mapX": 0.33,
+    "mapY": 0.72,
+    "editionLocked": false
+  },
+  {
+    "id": "SAMPLE-neon-coast",
+    "name": "Neon Coast Apparel",
+    "category": "casual-street",
+    "county": "Leonida",
+    "area": "Ocean Drive",
+    "howToFind": "SAMPLE — Mid-block on Ocean Drive, pink neon sign, open 24h.",
+    "mapX": 0.55,
+    "mapY": 0.31,
+    "editionLocked": false
+  },
+  {
+    "id": "SAMPLE-polo-verde",
+    "name": "Polo Verde",
+    "category": "formal",
+    "county": "Leonida",
+    "area": "Coral Keys",
+    "howToFind": "SAMPLE — Marina-side strip mall, green shutters, next to the yacht club entrance.",
+    "mapX": 0.71,
+    "mapY": 0.49,
+    "editionLocked": false
+  },
+  {
+    "id": "SAMPLE-track-kings",
+    "name": "Track Kings",
+    "category": "sportswear",
+    "county": "Leonida",
+    "area": "Little Bogota",
+    "howToFind": "SAMPLE — Beside the indoor track facility, bright orange exterior.",
+    "mapX": 0.29,
+    "mapY": 0.55,
+    "editionLocked": false
+  },
+  {
+    "id": "SAMPLE-paradise-finds",
+    "name": "Paradise Finds",
+    "category": "souvenir-swim",
+    "county": "Leonida",
+    "area": "Vice Beach South",
+    "howToFind": "SAMPLE — Tourist strip, look for the inflatable flamingo display out front.",
+    "mapX": 0.58,
+    "mapY": 0.19,
+    "editionLocked": false
+  }
+]
