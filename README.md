@@ -7,6 +7,17 @@ Currently, two official plugins are available:
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
+## Project retrospective
+
+**Problem.** A fan catalog needs easy navigation among clothing and stores.
+
+**Engineering decision & trade-off.** Use distinct React routes and views for wardrobe, stores and detail.
+
+**What changed / evidence.** Source defines the three routes and fan disclaimer; catalog completeness not verified. See [project source](src/App.tsx).
+
+**What I would do differently today.** Use sourced metadata, test mobile navigation and accessibility, and handle missing entries.
+
+
 ## React Compiler
 
 The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
